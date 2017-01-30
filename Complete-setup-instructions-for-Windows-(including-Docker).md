@@ -55,5 +55,3 @@ The log in Kitematic will show errors if PaintsChainer falls over while attempti
 When you're done you can just close Kitematic and it'll shut down the container and VM (assuming you set the Setting mentioned earlier on).
 
 From this point onward, when you want to use PaintsChainer, you should be able to just launch Kitematic, click `paintschainer-docker` on the left followed by `Start` and the launch `Web Preview` link.
-
-Note that currently images (both inputs and outputs) are never cleared up on the container so, eventually, you'd run out of space in it. If this happens you can delete the container and re-add it from `+ New` -> `My Images` -> `Create`, this won't have to redownload the 2GB again.
